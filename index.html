@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>Expense Tracker</h2>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#transactions">Transactions</a>
+            <a href="#">Report</a>
+            <a href="#">Setting</a>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Dashboard -->
+    <main class="main-content" id="dashboard">
+
+        <h1>Dashboard</h1>
+        <p>Welcome! Manage your money here.</p>
+
+
+        <!-- Summary Cards -->
+        <section class="summary-cards">
+
+            <div class="card">
+                <h3>Total Balance</h3>
+                <p id="total-balance">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Income</h3>
+                <p id="total-income">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="total-expenses">₹0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Add Transaction Form -->
+        <section class="transaction-section">
+
+            <h2>Add New Transaction</h2>
+
+            <form id="transaction-form">
+
+                <label for="description">Description</label>
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="e.g. Shopping"
+                    required
+                >
+
+                <label for="amount">Amount</label>
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter Amount"
+                    min="0.01"
+                    step="0.01"
+                    required
+                >
+
+                <label for="type">Transaction Type</label>
+                <select id="type">
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+
+                <label for="category">Category</label>
+                <select id="category">
+                    <option value="food">Food</option>
+                    <option value="travel">Travel</option>
+                    <option value="shopping">Shopping</option>
+                    <option value="salary">Salary</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="date">Date</label>
+                <input
+                    type="date"
+                    id="date"
+                    required
+                >
+
+                <button type="submit">Add Transaction</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Transaction History -->
+        <section class="history-section" id="transactions">
+
+            <h2>Transaction History</h2>
+
+            <div class="filters">
+
+                <!-- Filter by Type -->
+                <select id="type-filter">
+                    <option value="all">All Types</option>
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+
+                <!-- Filter by Category -->
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="food">Food</option>
+                    <option value="travel">Travel</option>
+                    <option value="shopping">Shopping</option>
+                    <option value="salary">Salary</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <!-- Filter by Date -->
+                <input type="date" id="date-filter">
+
+                <!-- Filter by Month -->
+                <input type="month" id="month-filter">
+
+                <!-- Reset Filters -->
+                <button type="button" id="reset-filters">Reset Filters</button>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Description</th>
+                            <th>Category</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="transaction-list">
+                        <!-- JavaScript will add transaction rows here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
