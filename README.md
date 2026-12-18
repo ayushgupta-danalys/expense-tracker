@@ -44,7 +44,11 @@ Expense-Tracker/
 
 ## Screenshots
 
-Screenshots of the application will be added here.
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Transaction History
+![Transaction History](screenshots/transactions.png)
 
 ## Future Improvements
 
