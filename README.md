@@ -48,7 +48,7 @@ Expense-Tracker/
 ![Dashboard](screenshots/dashboard.png)
 
 ### Transaction History
-![Transaction History](screenshots/transactions.png)
+![Transaction History](screenshots/transaction history.png)
 
 ## Future Improvements
 
